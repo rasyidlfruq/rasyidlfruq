@@ -1,5 +1,5 @@
 ## Hello I am Abdur Rasyid✌️
-![Abdur Rasyid](img/japanese-wheat-field.gif)
+![Abdur Rasyid](img/night-city.gif)
 <!--
 **rasyidlfruq/rasyidlfruq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
