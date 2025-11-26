@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Hello I am Abdur Rasyid✌️
+![Abdur Rasyid](img/github-banner-1.png)
 <!--
 **rasyidlfruq/rasyidlfruq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
